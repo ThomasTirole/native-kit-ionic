@@ -1,0 +1,7 @@
+{
+  "name": "native-kit-ionic",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "vue-vite"
+}
